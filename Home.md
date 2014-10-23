@@ -1,3 +1,5 @@
+# Multithreaded Client Server System
+
 The objective of this assignment is to write a multithreaded client server system for multiprocessing.
 The client will take user input that will be passed to the server for processing. The processing
 will consist of rotating the bits of the user input and factoring each result from the rotation.
